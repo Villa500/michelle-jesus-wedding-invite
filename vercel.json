@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/wedding", "destination": "/index.html" },
+    { "source": "/wedding/", "destination": "/index.html" },
+    { "source": "/wedding/assets/:path*", "destination": "/assets/:path*" }
+  ],
+  "redirects": [
+    { "source": "/", "destination": "https://www.zola.com/wedding/michelleandjesus2027", "permanent": false }
+  ]
+}
